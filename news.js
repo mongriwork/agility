@@ -3,7 +3,7 @@
    real: true = 인터넷에서 확인한 실제 자료(src = 출처) · false = 예시
    date 는 'YYYY-MM-DD' · grades 는 아래 GRADES 이름 그대로 */
 window.AG_DATA = {
-  updated: '2026-11-16',
+  updated: '2026-11-23',
   ranges: '다음 대회: 11월 28일 · 12월 12일',
   GRADES: ['비기너', '노비스 1', '노비스 2', '어질리티 1', '어질리티 2', '어질리티 3'],
   promo: { need: 3, note: '한국애견연맹 — 어질리티 1→2: 심사위원 2명 이상에게 엑설런트 3번 · 2→3: 클린런 3번 · 비기너 · 노비스는 승급 기준 없이 누구나' },
@@ -14,6 +14,8 @@ window.AG_DATA = {
     '어질리티 3': { min: 20, max: 22, lenMin: 100, lenMax: 250 },
   },
   events: [
+    { id: 'kkfdec26', name: 'KKF 코리아어질리티클럽 승급전 · 어질리티위원회 오픈', date: '2026-12-12', end: '2026-12-13', place: '소노펫 어질리티 센터', org: '한국애견연맹 · KKF 코리아어질리티클럽', grades: ['비기너', '노비스 1', '노비스 2', '어질리티 1', '어질리티 2', '어질리티 3'], deadline: '2026-11-29', fee: '비기너 · 노비스 2종목 6만 원 · 번외 2만 원', real: true, note: '12일(토) 오전 8시 — 제28회 비기너 · 노비스 승급전 + 제1회 어질리티위원회 오픈 랭킹전(어드밴스드 오픈 · 어질리티 오픈) / 13일(일) — 제82회 점핑 · 어질리티 승급전(KKF 어워즈 포인트 대회) · 신청 11월 22일 ~ 29일 자정 · 취소 · 변경은 12월 2일까지 · 비기너 · 노비스 심사 김민성', src: 'https://www.agility.co.kr/39/?bmode=view&idx=175826426&t=board' },
+    { id: 'gangwon26', name: '강원 FCI 인터내셔널 어질리티 경기대회', date: '2026-11-21', place: '홍천 소노벨 비발디파크', org: '한국애견연맹', real: true, note: '심사: 헤수스 페르난데스 크레스포(스페인) · 옛 골프연습장 자리', src: 'https://www.agility.co.kr/39/?bmode=view&idx=175312590&t=board' },
     { id: 'ares26bb', name: 'ARES : BORN TO BURN', date: '2026-12-12', place: '춘천 강아지숲', org: '아레스(ares.agility)', grades: ['비기너', '노비스 1', '노비스 2', '어질리티 1', '어질리티 2', '어질리티 3'], deadline: '2026-11-30', real: true, note: '2026년 마지막 아레스 · 서바이벌(라운드마다 실격 · 기준 시간 넘으면 탈락, 마지막엔 클린팀만) · 신청 11월 16일 ~ 30일 · 비기너~노비스 / 점핑0~점핑 플로우 / 어질리티~어질리티 오픈', src: 'https://www.instagram.com/ares.agility/p/DfjOWc6FMau/' },
     { id: 'kao27', name: '2027 어질리티 국가대표 선발전', date: '2026-11-28', end: '2026-11-29', place: '서울 송파 가든파이브 라이프 메인광장', org: '한국어질리티연합', real: true, note: '2027년 중국 국제대회에 나갈 국가대표를 뽑아요 · 이틀(28~29일)', src: 'https://news.mtn.co.kr/article/2026110212261424118' },
     { id: 'kao26', name: 'KAO 코리아 어질리티 오픈 2026', date: '2026-11-07', end: '2026-11-08', place: '강원 춘천 강아지숲', org: 'KAO 운영위원회 · 사단법인 사람과동물', real: true, note: '2027 WAO(세계 어질리티 오픈) 국가대표 선발전 · 키 250~600 다섯 체급 · 생후 18개월 이상', src: 'https://worldagilityopen.com' },
@@ -40,6 +42,7 @@ window.AG_DATA = {
         { tag: '코스 훈련', title: '이번 주 코스 훈련 영상', date: '2026-09-25', real: true, body: '이용민 대표 계정에 올라온 이번 주 코스 훈련 영상이에요.', src: 'https://www.instagram.com/yongtrain/reel/DdtgKPvx-So/' },
       ],
       news: [
+        { who: '클럽 회원(reina__papillon)', title: '강원 FCI 인터내셔널 통합 챔피언 · 점핑 1위', date: '2026-11-21', real: true, body: '강원 FCI 인터내셔널(11월 21~22일)에서 10월에 이어 두 번째 통합 챔피언 트로피와 점핑 1위를 받았다고 올렸어요.', src: 'https://www.instagram.com/reina__papillon/p/DgCMPXpofpi/' },
         { who: '메타 · 망치 · 치로 외', title: '2027 WAO 국가대표 선발', date: '2026-11-09', real: true, body: 'KAO 대회(11월 7~8일, 2027 WAO 국가대표 선발전) — 250체급 메타 1위 · 여름 2위 / 300체급 또로 2위 · 라떼 3위 / 400체급 망치 1위 / 500체급 치로 1위 · 팥쥐 2위 · 마리 3위 / 600체급 머스탱 2위', src: 'https://www.instagram.com/kinder_doggy_agility.club/reel/Dfg8Zo7STgw/' },
         { who: '이용민 대표', title: 'ARES: GAME ON 심사 · 소망 최고 선수', date: '2026-10-30', real: true, body: 'ARES: GAME ON 대회에서 이용민 대표가 일부 종목 심사를 맡았고, 소망이 그 경기 최고 선수로 뽑혔어요.', src: 'https://www.instagram.com/yongtrain/p/DfI6S9HmJMF/' },
         { who: '팟지', title: '독스포츠 시리즈 1편 AG Pro 1위', date: '2026-10-18', real: true, body: '독스포츠 시리즈 1편(10월 17일)에서 이용민 대표와 팟지가 AG Pro 실수 없이 완주해 1위, JP Pro 3위.', src: 'https://www.instagram.com/yongtrain/reel/DeoMr7rRyWp/' },
